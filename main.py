@@ -2,10 +2,7 @@
 
 import os
 
-LINE = (
-    "Sorry I'm late — my cat sat on my keys, stared me down, "
-    "and successfully negotiated a later departure."
-)
+LINE = "Sorry I'm late — my cat held my keys hostage until I agreed to her terms."
 
 
 def main() -> None:
